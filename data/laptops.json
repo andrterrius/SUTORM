@@ -1,0 +1,131 @@
+{
+  "name": "laptops",
+  "model_class": "Laptop",
+  "model_class_path": "src.core.models.models.Laptop",
+  "models": [
+    {
+      "id": 1,
+      "manufacturer": "Apple",
+      "model_name": "MacBook Pro 16",
+      "processor": "Apple M3 Pro",
+      "ram_gb": 16,
+      "storage_gb": 512
+    },
+    {
+      "id": 2,
+      "manufacturer": "Apple",
+      "model_name": "MacBook Air 13",
+      "processor": "Apple M2",
+      "ram_gb": 8,
+      "storage_gb": 256
+    },
+    {
+      "id": 3,
+      "manufacturer": "Dell",
+      "model_name": "XPS 13 Plus",
+      "processor": "Intel Core i7-1360P",
+      "ram_gb": 16,
+      "storage_gb": 512
+    },
+    {
+      "id": 4,
+      "manufacturer": "Dell",
+      "model_name": "Latitude 5540",
+      "processor": "Intel Core i7-1370P",
+      "ram_gb": 32,
+      "storage_gb": 1024
+    },
+    {
+      "id": 5,
+      "manufacturer": "HP",
+      "model_name": "Spectre x360 14",
+      "processor": "Intel Core i7-1355U",
+      "ram_gb": 16,
+      "storage_gb": 512
+    },
+    {
+      "id": 6,
+      "manufacturer": "HP",
+      "model_name": "Envy 17",
+      "processor": "Intel Core i9-13900H",
+      "ram_gb": 32,
+      "storage_gb": 2048
+    },
+    {
+      "id": 7,
+      "manufacturer": "Lenovo",
+      "model_name": "ThinkPad X1 Carbon",
+      "processor": "Intel Core i7-1365U",
+      "ram_gb": 16,
+      "storage_gb": 512
+    },
+    {
+      "id": 8,
+      "manufacturer": "Lenovo",
+      "model_name": "Legion Pro 7i",
+      "processor": "Intel Core i9-13900HX",
+      "ram_gb": 32,
+      "storage_gb": 1024
+    },
+    {
+      "id": 9,
+      "manufacturer": "Asus",
+      "model_name": "ROG Zephyrus G14",
+      "processor": "AMD Ryzen 9 7940HS",
+      "ram_gb": 16,
+      "storage_gb": 1024
+    },
+    {
+      "id": 10,
+      "manufacturer": "Asus",
+      "model_name": "ZenBook 14 OLED",
+      "processor": "Intel Core i5-1340P",
+      "ram_gb": 8,
+      "storage_gb": 256
+    },
+    {
+      "id": 11,
+      "manufacturer": "Microsoft",
+      "model_name": "Surface Laptop 5",
+      "processor": "Intel Core i7-1255U",
+      "ram_gb": 16,
+      "storage_gb": 512
+    },
+    {
+      "id": 12,
+      "manufacturer": "Acer",
+      "model_name": "Swift 3",
+      "processor": "AMD Ryzen 5 7530U",
+      "ram_gb": 8,
+      "storage_gb": 256
+    },
+    {
+      "id": 13,
+      "manufacturer": "MSI",
+      "model_name": "Stealth 16 Studio",
+      "processor": "Intel Core i9-13900H",
+      "ram_gb": 64,
+      "storage_gb": 2048
+    },
+    {
+      "id": 14,
+      "manufacturer": "Lenovo",
+      "model_name": "IdeaPad 3",
+      "processor": "AMD Ryzen 5 5500U",
+      "ram_gb": 8,
+      "storage_gb": 256
+    },
+    {
+      "id": 15,
+      "manufacturer": "Apple",
+      "model_name": "MacBook Pro 14",
+      "processor": "Apple M3",
+      "ram_gb": 16,
+      "storage_gb": 512
+    }
+  ],
+  "autoincrement": {
+    "counter": 15,
+    "initialized": true
+  }
+}
