@@ -76,19 +76,18 @@ class MainWindow(QMainWindow):
 
     def closeEvent(self, event):
         """Обработчик закрытия окна"""
-        if self.table_manager.has_pending_changes():
-            result = self.dialog_handler.ask_save_changes(
-                'Сохранить изменения?',
-                'Вы хотите сохранить изменения перед выходом?')
+        result = self.dialog_handler.ask_save_changes(
+            'Сохранить изменения?',
+            'Вы хотите сохранить изменения перед выходом?')
 
-            if result == 'save':
-                self.table_manager.save_table_changes()
-                if not self.database_manager.save_database(self):
-                    event.ignore()
-                    return
-            elif result == 'cancel':
+        if result == 'save':
+            self.table_manager.save_table_changes()
+            if not self.database_manager.save_database(self):
                 event.ignore()
                 return
+        elif result == 'cancel':
+            event.ignore()
+            return
 
         event.accept()
 
